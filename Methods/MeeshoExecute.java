@@ -1,0 +1,40 @@
+class MeeshoExecute{
+	public static void main(String mees[]){
+		Meesho.createAccount("Harsha", 7894525475L, "harsh@123", "harsh@123", "AD57554");
+		Meesho.createAccount("Anita", 7894525476L, "anita@123", "anita@123", "AD57555");
+		Meesho.createAccount("Ravi", 7894525477L, "ravi@123", "ravi@123", "AD57556");
+		Meesho.createAccount("Sneha", 7894525478L, "sneha@123", "sneha@123", "AD57557");
+		Meesho.createAccount("Kiran", 7894525479L, "kiran@123", "kiran@123", "AD57558");
+		Meesho.createAccount("Priya", 7894525480L, "priya@123", "priya@123", "AD57559");
+		Meesho.createAccount("Arjun", 7894525481L, "arjun@123", "arjun@123", "AD57560");
+		Meesho.createAccount("Meera", 7894525482L, "meera@123", "meera@123", "AD57561");
+		Meesho.createAccount("Vikram", 7894525483L, "vikram@123", "vikram@123", "AD57562");
+		Meesho.createAccount("Lakshmi", 7894525484L, "lakshmi@123", "lakshmi@123", "AD57563");
+		Meesho.createAccount("Suresh", 7894525485L, "suresh@123", "suresh@123", "AD57564");
+		Meesho.createAccount("Divya", 7894525486L, "divya@123", "divya@123", "AD57565");
+		Meesho.createAccount("Manoj", 7894525487L, "manoj@123", "manoj@123", "AD57566");
+		Meesho.createAccount("Pooja", 7894525488L, "pooja@123", "pooja@123", "AD57567");
+		Meesho.createAccount("Rahul", 7894525489L, "rahul@123", "rahul@123", "AD57568");
+		Meesho.createAccount("Neha", 7894525490L, "neha@123", "neha@123", "AD57569");
+		Meesho.createAccount("Santosh", 7894525491L, "santosh@123", "santosh@123", "AD57570");
+		Meesho.createAccount("Asha", 7894525492L, "asha@123", "asha@123", "AD57571");
+		Meesho.createAccount("Karthik", 7894525493L, "karthik@123", "karthik@123", "AD57572");
+		Meesho.createAccount("Shalini", 7894525494L, "shalini@123", "shalini@123", "AD57573");
+		Meesho.createAccount("Naveen", 7894525495L, "naveen@123", "naveen@123", "AD57574");
+		Meesho.createAccount("Geeta", 7894525496L, "geeta@123", "geeta@123", "AD57575");
+		Meesho.createAccount("Ajay", 7894525497L, "ajay@123", "ajay@123", "AD57576");
+		Meesho.createAccount("Radha", 7894525498L, "radha@123", "radha@123", "AD57577");
+		Meesho.createAccount("Vishal", 7894525499L, "vishal@123", "vishal@123", "AD57578");
+		Meesho.createAccount("Anjali", 7894525500L, "anjali@123", "anjali@123", "AD57579");
+		Meesho.createAccount("Deepak", 7894525501L, "deepak@123", "deepak@123", "AD57580");
+		Meesho.createAccount("Ramesh", 7894525502L, "ramesh@123", "ramesh@123", "AD57581");
+		Meesho.createAccount("Komal", 7894525503L, "komal@123", "komal@123", "AD57582");
+		Meesho.createAccount("Ashok", 7894525504L, "ashok@123", "ashok@123", "AD57583");
+		Meesho.createAccount("Sunita", 7894525505L, "sunita@123", "sunita@123", "AD57584");
+		Meesho.createAccount("Mahesh", 7894525506L, "mahesh@123", "mahesh@123", "AD57585");
+		Meesho.createAccount("Rekha", 7894525507L, "rekha@123", "rekha@123", "AD57586");
+		Meesho.createAccount("Gopal", 7894525508L, "gopal@123", "gopal@123", "AD57587");
+		Meesho.createAccount("Shweta", 7894525509L, "shweta@123", "shweta@123", "AD57588");
+		Meesho.createAccount("Tarun", 7894525510L, "tarun@123", "tarun@123", "AD57589");
+	}
+}
