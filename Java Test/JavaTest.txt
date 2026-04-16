@@ -1,0 +1,168 @@
+1) what is Constructor Chaining Using This() with Example
+
+
+
+
+2)Explain default value assigned to instance Variable in Java with example
+--> For instance variable if you not assign the value using object that will take default value 
+    it is given by compailer that for int 0 and for string null
+	
+	eg:
+	class Hospital{
+	int hospitalId;
+	String hospitalName;
+	String fees;
+	public void getHospitalDetails(){
+	System.out.println("Hospital Id is"+hospitalId);
+	System.out.println("Hospital name is"+hospitalName);
+	System.out.println("Hospital fees is"+fees);
+	}
+	}
+	
+	classHospitalRunner{
+	public static void main(String args[]){
+	Hospital hospital = new Hospital();
+	// here i going to create copy and going to assign default value
+	}
+	}
+	
+3) Write a Java program to perform CRUD operation on array
+	create an array
+	Read/display an array
+	Update an element
+	delete an element
+	
+-->class Amazon {
+    String categoryNames[] = new String[21];
+    int index;
+
+    public boolean addCategory(String category) {
+        boolean isAdded = false;
+
+	if (index < categoryNames.length) {
+		if (category != null && !category.isEmpty()) {
+			categoryNames[index++] = category;
+			isAdded = true;
+		} else {
+			System.out.println("This is not valid");
+		}
+	} else {
+		System.out.println("Array is full, Try next time");
+	}
+
+	return isAdded;
+    }
+
+    public void getCategories() {
+        for (String category : categoryNames) {
+            System.out.println(category);
+        }
+    }
+
+    public String getCategoryByName(String categoryName) {
+        String name = null;
+        for (String category : categoryNames) {
+            if (category == categoryName) {
+                name = category;
+                break;
+            }
+        }
+        if (name == null)
+            System.out.println(categoryName + " is not available");
+
+        return name;
+    }
+
+    public boolean updateCategoryName(String existingCategoryName, String updatedCategoryName) {
+        boolean isUpdated = false;
+        for (int i = 0; i < categoryNames.length; i++) {
+            if (existingCategoryName == categoryNames[i]) {
+                categoryNames[i] = updatedCategoryName;
+                isUpdated = true;
+            }
+        }
+        if (isUpdated == false)
+            System.out.println(existingCategoryName + " is not updated");
+
+        return isUpdated;
+    }
+
+    public boolean deleteCategory(String categoryName) {
+        boolean isDeleted = false;
+        for (int i = 0; i < categoryNames.length; i++) {
+            if (categoryName == categoryNames[i]) {
+                categoryNames[i] = null;
+                isDeleted = true;
+            }
+        }
+        if (isDeleted == false)
+            System.out.println(categoryName + " is not deleted");
+
+        return isDeleted;
+    }
+}
+
+class AmazonRunner {
+    public static void main(String[] args) {
+
+        Amazon amazon = new Amazon();
+
+        boolean added = amazon.addCategory("Electronics");
+        System.out.println(added);
+        added = amazon.addCategory("Clothing");
+        System.out.println(added);
+        added = amazon.addCategory("Books");
+        System.out.println(added);
+        added = amazon.addCategory("Home");
+        System.out.println(added);
+        added = amazon.addCategory("Furniture");
+        System.out.println(added);
+        added = amazon.addCategory("Toys");
+        System.out.println(added);
+        added = amazon.addCategory("Groceries");
+        System.out.println(added);
+        added = amazon.addCategory("Sports");
+        System.out.println(added);
+        added = amazon.addCategory("Beauty");
+        System.out.println(added);
+        added = amazon.addCategory("Mobiles");
+        System.out.println(added);
+        added = amazon.addCategory("Laptops");
+        System.out.println(added);
+        added = amazon.addCategory("Accessories");
+        System.out.println(added);
+        added = amazon.addCategory("Shoes");
+        System.out.println(added);
+        added = amazon.addCategory("Watches");
+        System.out.println(added);
+        added = amazon.addCategory("Kitchen");
+        System.out.println(added);
+        added = amazon.addCategory("Garden");
+        System.out.println(added);
+        added = amazon.addCategory("Automotive");
+        System.out.println(added);
+        added = amazon.addCategory("Health");
+        System.out.println(added);
+        added = amazon.addCategory("Baby");
+        System.out.println(added);
+        added = amazon.addCategory("Pet Supplies");
+        System.out.println(added);
+        added = amazon.addCategory("Office Products");
+        System.out.println(added);
+
+        amazon.getCategories();
+
+        String name = amazon.getCategoryByName("Mobiles");
+        System.out.println(name + " is available");
+
+        boolean updated = amazon.updateCategoryName("Books", "Stationery");
+        System.out.println(updated);
+
+        amazon.getCategories();
+
+        boolean deleted = amazon.deleteCategory("Toys");
+        System.out.println(deleted);
+
+        amazon.getCategories();
+    }
+}
